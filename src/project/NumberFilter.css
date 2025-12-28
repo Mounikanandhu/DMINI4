@@ -1,0 +1,18 @@
+.number-container {
+  width: 300px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #4caf50;
+  border-radius: 10px;
+}
+
+.even-number {
+  list-style: none;
+  margin: 8px 0;
+  padding: 8px;
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+}
